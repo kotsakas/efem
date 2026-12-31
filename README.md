@@ -4,7 +4,7 @@
 
 # eFeM
 
-**Το ραδιόφωνό σου στο Mac · Your radio on the Mac**
+**Το ραδιόφωνο, όπως το θέλεις εσύ. · Radio, your way**
 
 Δωρεάν · Χωρίς διαφημίσεις · Χωρίς λογαριασμό<br>
 <sub>Free · No ads · No account</sub>
@@ -38,11 +38,36 @@
 
 Βρες τους σταθμούς που σου αρέσουν και φτιάξε το eFeM όπως το θέλεις.
 
-- **Δικοί σου σταθμοί:** από ανοιχτό κατάλογο ή με δική σου διεύθυνση
-- **Αγαπημένοι και καρφιτσωμένοι:** οι σταθμοί σου, ένα κλικ μακριά
-- **Όπως το θέλεις:** χρώματα, φωτεινό ή σκούρο, δική σου αρχική οθόνη
-- **Ιστορικό και στατιστικά:** τι άκουσες και πόσο
-- **Ελληνικά και αγγλικά:** αλλάζεις όποτε θέλεις
+### Πάντα δίπλα στο ρολόι
+
+Το eFeM έχει δικό του **εικονίδιο στη γραμμή μενού**, πάνω δεξιά. Με ένα κλικ ανοίγει ένα μικρό παράθυρο, χωρίς να αφήσεις αυτό που κάνεις:
+
+- οι καρφιτσωμένοι σου σταθμοί, έτοιμοι να παίξουν
+- ποιος σταθμός και ποιο τραγούδι ακούγεται
+- αναπαραγωγή, ένταση και χρονοδιακόπτης ύπνου
+
+Κλείνεις το παράθυρο της εφαρμογής και η μουσική συνεχίζει. Αν δεν θέλεις το εικονίδιο, το κλείνεις από τις Ρυθμίσεις.
+
+### Χαρακτηριστικά
+
+<table>
+<tr>
+<td width="50%" valign="top"><b>Δικοί σου σταθμοί</b><br>Βρες τους σε ανοιχτό κατάλογο από όλο τον κόσμο ή πρόσθεσε δική σου διεύθυνση.</td>
+<td width="50%" valign="top"><b>Αγαπημένοι και καρφιτσωμένοι</b><br>Όσους αγαπημένους θέλεις, και πέντε καρφιτσωμένους ένα κλικ μακριά.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>Τίτλος τραγουδιού</b><br>Βλέπεις τι παίζει και, αν θες, παίρνεις ειδοποίηση όταν αλλάζει.</td>
+<td width="50%" valign="top"><b>Ανακάλυψη</b><br>Κορυφαίες επιλογές, παρόμοιοι σταθμοί και «Έκπληξέ με».</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>Το μήνυμα της ημέρας</b><br>Ημερομηνία, καιρός, γιορτές και μικρές ιστορίες από το ραδιόφωνο.</td>
+<td width="50%" valign="top"><b>Όπως το θέλεις</b><br>Χρώματα, γραφικά, φωτεινό ή σκούρο και αρχική οθόνη στη σειρά που σου ταιριάζει.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>Ιστορικό και στατιστικά</b><br>Τι άκουσες και πόσο.</td>
+<td width="50%" valign="top"><b>Στο Mac σου</b><br>AirPlay, άνοιγμα με την εκκίνηση, αντίγραφο των σταθμών και των ρυθμίσεων, ελληνικά και αγγλικά.</td>
+</tr>
+</table>
 
 **Χρειάζεται:** macOS 13 ή νεότερο, σε Mac με Apple Silicon ή Intel.
 
@@ -76,11 +101,36 @@
 
 Find the stations you like and make eFeM your own.
 
-- **Your stations:** from an open directory or your own address
-- **Favourites and pins:** your stations, one click away
-- **Make it yours:** colours, light or dark, your own home screen
-- **History and stats:** what you listened to and how much
-- **Greek and English:** switch whenever you like
+### Always next to the clock
+
+eFeM has its own **menu bar icon**, at the top right. One click opens a small window, without leaving what you are doing:
+
+- your pinned stations, ready to play
+- which station and which song you are hearing
+- play, volume and sleep timer
+
+Close the app window and the music keeps playing. If you do not want the icon, turn it off in Settings.
+
+### Features
+
+<table>
+<tr>
+<td width="50%" valign="top"><b>Your stations</b><br>Find them in an open worldwide directory or add your own address.</td>
+<td width="50%" valign="top"><b>Favourites and pins</b><br>As many favourites as you like, and five pins one click away.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>Song titles</b><br>See what is playing and, if you wish, get a notification when it changes.</td>
+<td width="50%" valign="top"><b>Discovery</b><br>Top picks, similar stations and “Surprise me”.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>Message of the day</b><br>Date, weather, holidays and little stories from radio history.</td>
+<td width="50%" valign="top"><b>Make it yours</b><br>Colours, patterns, light or dark, and a home screen in the order you like.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>History and stats</b><br>What you listened to and how much.</td>
+<td width="50%" valign="top"><b>At home on your Mac</b><br>AirPlay, open at login, backup of your stations and settings, Greek and English.</td>
+</tr>
+</table>
 
 **Requirements:** macOS 13 or later, on a Mac with Apple Silicon or Intel.
 
