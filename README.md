@@ -38,16 +38,6 @@
 
 Βρες τους σταθμούς που σου αρέσουν και φτιάξε το eFeM όπως το θέλεις.
 
-### Πάντα δίπλα στο ρολόι
-
-Το eFeM έχει δικό του **εικονίδιο στη γραμμή μενού**, πάνω δεξιά. Με ένα κλικ ανοίγει ένα μικρό παράθυρο, χωρίς να αφήσεις αυτό που κάνεις:
-
-- οι καρφιτσωμένοι σου σταθμοί, έτοιμοι να παίξουν
-- ποιος σταθμός και ποιο τραγούδι ακούγεται
-- αναπαραγωγή, ένταση και χρονοδιακόπτης ύπνου
-
-Κλείνεις το παράθυρο της εφαρμογής και η μουσική συνεχίζει. Αν δεν θέλεις το εικονίδιο, το κλείνεις από τις Ρυθμίσεις.
-
 ### Χαρακτηριστικά
 
 <table>
@@ -66,6 +56,10 @@
 <tr>
 <td width="50%" valign="top"><b>Ιστορικό και στατιστικά</b><br>Τι άκουσες και πόσο.</td>
 <td width="50%" valign="top"><b>Στο Mac σου</b><br>AirPlay, άνοιγμα με την εκκίνηση, αντίγραφο των σταθμών και των ρυθμίσεων, ελληνικά και αγγλικά.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>Στη γραμμή μενού</b><br>Οι καρφιτσωμένοι σταθμοί, αναπαραγωγή και ένταση με ένα κλικ, δίπλα στο ρολόι.</td>
+<td width="50%" valign="top"><b>Χρονοδιακόπτης ύπνου</b><br>Η μουσική σταματά μόνη της όταν το ορίσεις.</td>
 </tr>
 </table>
 
@@ -101,16 +95,6 @@
 
 Find the stations you like and make eFeM your own.
 
-### Always next to the clock
-
-eFeM has its own **menu bar icon**, at the top right. One click opens a small window, without leaving what you are doing:
-
-- your pinned stations, ready to play
-- which station and which song you are hearing
-- play, volume and sleep timer
-
-Close the app window and the music keeps playing. If you do not want the icon, turn it off in Settings.
-
 ### Features
 
 <table>
@@ -129,6 +113,10 @@ Close the app window and the music keeps playing. If you do not want the icon, t
 <tr>
 <td width="50%" valign="top"><b>History and stats</b><br>What you listened to and how much.</td>
 <td width="50%" valign="top"><b>At home on your Mac</b><br>AirPlay, open at login, backup of your stations and settings, Greek and English.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>In the menu bar</b><br>Your pinned stations, play and volume in one click, next to the clock.</td>
+<td width="50%" valign="top"><b>Sleep timer</b><br>The music stops by itself when you tell it to.</td>
 </tr>
 </table>
 
