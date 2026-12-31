@@ -3,13 +3,13 @@
 Δωρεάν εφαρμογή διαδικτυακού ραδιοφώνου για Mac.
 A free internet radio app for Mac.
 
-<img width="3724" height="2208" alt="efem4" src="https://github.com/user-attachments/assets/fd3fa3d3-71e1-4f50-b5f2-3ae790e462c0" />
-
-<img width="3724" height="2208" alt="efem3" src="https://github.com/user-attachments/assets/a51432a1-4dd9-4c35-9199-c35e5c0ce462" />
+<img width="3724" height="2208" alt="efem1" src="https://github.com/user-attachments/assets/0d36164b-5c72-4035-9e1d-aff855d3d381" />
 
 <img width="3724" height="2208" alt="efem2" src="https://github.com/user-attachments/assets/b688dfdb-2a71-4d15-99c4-b645f8129ec8" />
 
-<img width="3724" height="2208" alt="efem1" src="https://github.com/user-attachments/assets/0d36164b-5c72-4035-9e1d-aff855d3d381" />
+<img width="3724" height="2208" alt="efem3" src="https://github.com/user-attachments/assets/a51432a1-4dd9-4c35-9199-c35e5c0ce462" />
+
+<img width="3724" height="2208" alt="efem4" src="https://github.com/user-attachments/assets/fd3fa3d3-71e1-4f50-b5f2-3ae790e462c0" />
 
 
 ### [⬇️ Κατέβασμα · Download](https://github.com/kotsakas/efem/releases/latest)
