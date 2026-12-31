@@ -83,7 +83,7 @@
 
 Το eFeM δεν έρχεται με σταθμούς. Τους διαλέγεις εσύ, από τον ανοιχτό κατάλογο [radio-browser.info](https://www.radio-browser.info) ή με δική σου διεύθυνση. Ο ήχος έρχεται απευθείας από κάθε σταθμό. Τα ονόματα και τα σήματα ανήκουν στους κατόχους τους.
 
-Αν εκπροσωπείς σταθμό ή έχεις δικαίωμα σε κάτι που εμφανίζεται, επικοινώνησε μαζί μου και θα αφαιρεθεί ή θα διορθωθεί το συντομότερο.
+Αν εκπροσωπείς σταθμό ή έχεις δικαίωμα σε κάτι που εμφανίζεται, [επικοινώνησε μαζί μου](https://kotsakas.gr) και θα αφαιρεθεί ή θα διορθωθεί το συντομότερο.
 
 ### Απόρρητο
 
@@ -140,7 +140,7 @@ eFeM checks once a day for a new version and lets you know (you can turn this of
 
 eFeM ships with no stations. You choose them, from the open directory [radio-browser.info](https://www.radio-browser.info) or by adding your own address. Audio comes straight from each station. Names and marks belong to their owners.
 
-If you represent a station, or hold rights to something that appears in the app, write to christos@kotsakas.gr and it will be removed or corrected as soon as possible.
+If you represent a station, or hold rights to something that appears in the app, [contact me](kotsakas.gr) and it will be removed or corrected as soon as possible.
 
 ### Privacy
 
