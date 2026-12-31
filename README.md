@@ -1,26 +1,48 @@
+<div align="center">
+
+<img src="efem-logo.png" width="140" alt="eFeM">
+
 # eFeM
 
-Δωρεάν εφαρμογή διαδικτυακού ραδιοφώνου για Mac.
-A free internet radio app for Mac.
+**Το ραδιόφωνό σου στο Mac · Your radio on the Mac**
 
-<img width="3724" height="2208" alt="efem1" src="https://github.com/user-attachments/assets/0d36164b-5c72-4035-9e1d-aff855d3d381" />
+Δωρεάν · Χωρίς διαφημίσεις · Χωρίς λογαριασμό<br>
+<sub>Free · No ads · No account</sub>
 
-<img width="3724" height="2208" alt="efem2" src="https://github.com/user-attachments/assets/b688dfdb-2a71-4d15-99c4-b645f8129ec8" />
+<p>
+  <img src="https://img.shields.io/github/v/release/kotsakas/efem?label=version&color=e0765a" alt="Έκδοση · Version">
+  <img src="https://img.shields.io/badge/macOS-13%2B-e0765a" alt="macOS 13+">
+  <img src="https://img.shields.io/badge/Apple%20Silicon%20%7C%20Intel-universal-e0765a" alt="Apple Silicon και Intel">
+</p>
 
-<img width="3724" height="2208" alt="efem3" src="https://github.com/user-attachments/assets/a51432a1-4dd9-4c35-9199-c35e5c0ce462" />
+## [⬇️ Κατέβασμα · Download](https://github.com/kotsakas/efem/releases/latest)
 
-<img width="3724" height="2208" alt="efem4" src="https://github.com/user-attachments/assets/fd3fa3d3-71e1-4f50-b5f2-3ae790e462c0" />
+[Ελληνικά](#ελληνικά) · [English](#english)
 
+</div>
 
-### [⬇️ Κατέβασμα · Download](https://github.com/kotsakas/efem/releases/latest)
-
-[Read in English](#english "English")
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/user-attachments/assets/0d36164b-5c72-4035-9e1d-aff855d3d381"><img src="https://github.com/user-attachments/assets/0d36164b-5c72-4035-9e1d-aff855d3d381" alt="eFeM, εικόνα 1 · screenshot 1"></a></td>
+<td width="50%"><a href="https://github.com/user-attachments/assets/b688dfdb-2a71-4d15-99c4-b645f8129ec8"><img src="https://github.com/user-attachments/assets/b688dfdb-2a71-4d15-99c4-b645f8129ec8" alt="eFeM, εικόνα 2 · screenshot 2"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/user-attachments/assets/a51432a1-4dd9-4c35-9199-c35e5c0ce462"><img src="https://github.com/user-attachments/assets/a51432a1-4dd9-4c35-9199-c35e5c0ce462" alt="eFeM, εικόνα 3 · screenshot 3"></a></td>
+<td width="50%"><a href="https://github.com/user-attachments/assets/fd3fa3d3-71e1-4f50-b5f2-3ae790e462c0"><img src="https://github.com/user-attachments/assets/fd3fa3d3-71e1-4f50-b5f2-3ae790e462c0" alt="eFeM, εικόνα 4 · screenshot 4"></a></td>
+</tr>
+</table>
 
 ---
 
 ## Ελληνικά
 
-Βρες τους σταθμούς που σου αρέσουν και φτιάξε το eFeM όπως το θέλεις. Ελληνικά και αγγλικά, χωρίς διαφημίσεις, χωρίς λογαριασμό.
+Βρες τους σταθμούς που σου αρέσουν και φτιάξε το eFeM όπως το θέλεις.
+
+- **Δικοί σου σταθμοί:** από ανοιχτό κατάλογο ή με δική σου διεύθυνση
+- **Αγαπημένοι και καρφιτσωμένοι:** οι σταθμοί σου, ένα κλικ μακριά
+- **Όπως το θέλεις:** χρώματα, φωτεινό ή σκούρο, δική σου αρχική οθόνη
+- **Ιστορικό και στατιστικά:** τι άκουσες και πόσο
+- **Ελληνικά και αγγλικά:** αλλάζεις όποτε θέλεις
 
 **Χρειάζεται:** macOS 13 ή νεότερο, σε Mac με Apple Silicon ή Intel.
 
@@ -52,7 +74,13 @@ A free internet radio app for Mac.
 
 ## English
 
-Find the stations you like and make eFeM your own. Greek and English, no ads, no account.
+Find the stations you like and make eFeM your own.
+
+- **Your stations:** from an open directory or your own address
+- **Favourites and pins:** your stations, one click away
+- **Make it yours:** colours, light or dark, your own home screen
+- **History and stats:** what you listened to and how much
+- **Greek and English:** switch whenever you like
 
 **Requirements:** macOS 13 or later, on a Mac with Apple Silicon or Intel.
 
@@ -82,6 +110,13 @@ There is no account and no tracking. Your stations, settings and history stay on
 
 ---
 
+<div align="center">
+<sub>
+
 **Πηγές · Credits:** Wikipedia (CC BY-SA 4.0) · Open-Meteo.com (CC BY 4.0) · radio-browser.info · hls.js (Apache 2.0)
 
-© 2026 Christos Kotsakas. Με επιφύλαξη παντός δικαιώματος · All rights reserved.
+From the Mind of <a href="https://kotsakas.gr">Christos Kotsakas</a><br>
+© 2026 Με επιφύλαξη παντός δικαιώματος · All rights reserved.
+
+</sub>
+</div>
