@@ -72,6 +72,7 @@
 3. Άνοιξε το eFeM. Την πρώτη φορά το Mac θα πει ότι δεν μπορεί να το ελέγξει. Κλείσε το μήνυμα (**όχι** «Μετακίνηση στον Κάδο»).
 4. Μενού Apple → **Ρυθμίσεις συστήματος** → **Απόρρητο και ασφάλεια** → κατέβα ως την «Ασφάλεια» → **Άνοιγμα οπωσδήποτε**. Το κουμπί μένει εκεί για περίπου μία ώρα μετά την προσπάθεια.
 5. Επιβεβαίωσε και βάλε τον κωδικό του Mac σου.
+6. Αν το εικονίδιο στο Dock «χοροπηδάει» και η εφαρμογή δεν ανοίγει, κάνε **επανεκκίνηση** του Mac και άνοιξέ την ξανά.
 
 Το μήνυμα εμφανίζεται επειδή η εφαρμογή δεν έχει περάσει από τον έλεγχο της Apple. Άνοιξέ την μόνο αν την κατέβασες από αυτή τη σελίδα.
 
@@ -129,6 +130,7 @@ Find the stations you like and make eFeM your own.
 3. Open eFeM. The first time, your Mac will say it cannot check the app. Close the message (do **not** choose “Move to Trash”).
 4. Apple menu → **System Settings** → **Privacy & Security** → scroll down to Security → **Open Anyway**. The button stays there for about an hour after you try to open the app.
 5. Confirm and enter your Mac password.
+6. If the Dock icon keeps bouncing and the app does not open, **restart** your Mac and open it again.
 
 The message appears because the app has not been checked (notarized) by Apple. Only open it if you downloaded it from this page.
 
@@ -140,7 +142,7 @@ eFeM checks once a day for a new version and lets you know (you can turn this of
 
 eFeM ships with no stations. You choose them, from the open directory [radio-browser.info](https://www.radio-browser.info) or by adding your own address. Audio comes straight from each station. Names and marks belong to their owners.
 
-If you represent a station, or hold rights to something that appears in the app, [contact me](kotsakas.gr) and it will be removed or corrected as soon as possible.
+If you represent a station, or hold rights to something that appears in the app, [contact me](https://kotsakas.gr) and it will be removed or corrected as soon as possible.
 
 ### Privacy
 
