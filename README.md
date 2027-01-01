@@ -4,7 +4,7 @@
 
 # eFeM
 
-**Το ραδιόφωνο, όπως το θέλεις εσύ. · Radio, your way**
+**Άνοιξε το ράδιο. · Turn on the radio.**
 
 Δωρεάν · Χωρίς διαφημίσεις · Χωρίς λογαριασμό<br>
 <sub>Free · No ads · No account</sub>
@@ -42,19 +42,23 @@
 
 <table>
 <tr>
-<td width="50%" valign="top"><b>Δικοί σου σταθμοί</b><br>Βρες τους σε ανοιχτό κατάλογο από όλο τον κόσμο ή πρόσθεσε δική σου διεύθυνση.</td>
-<td width="50%" valign="top"><b>Αγαπημένοι και καρφιτσωμένοι</b><br>Όσους αγαπημένους θέλεις, με ταξινόμηση και είδη, και εννέα καρφιτσωμένους ένα κλικ μακριά.</td>
+<td width="50%" valign="top"><b>Δικοί σου σταθμοί</b><br>Βρες τους σε ανοιχτό κατάλογο, με επιλογή γλώσσας και χώρας, ή πρόσθεσε δική σου διεύθυνση.</td>
+<td width="50%" valign="top"><b>Αγαπημένοι και καρφιτσωμένοι</b><br>Όσους αγαπημένους θέλεις, με ταξινόμηση και είδη, και εννέα καρφιτσωμένους ένα κλικ μακριά. Τους ξεχωρίζεις από τη γεμάτη καρδιά και καρφίτσα.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>Τίτλος τραγουδιού</b><br>Βλέπεις τι παίζει, και σε πλήρη οθόνη. Αν θες, παίρνεις ειδοποίηση όταν αλλάζει.</td>
-<td width="50%" valign="top"><b>Ανακάλυψη</b><br>Κορυφαίες επιλογές, παρόμοιοι σταθμοί και «Τυχαία επιλογή».</td>
+<td width="50%" valign="top"><b>Αναγνώριση τραγουδιού</b><br>Δεν γράφει ο σταθμός τι παίζει; Πάτα τη νότα με το ερωτηματικό: το Shazam του Mac βρίσκει το τραγούδι και το κρατά στο Ιστορικό, με σύνδεσμο.</td>
+<td width="50%" valign="top"><b>Στοιχεία σταθμού</b><br>Είδος, γλώσσα, χώρα, ποιότητα και ιστοσελίδα, όπου υπάρχουν.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>Το μήνυμα της ημέρας</b><br>Ημερομηνία, καιρός, γιορτές και μικρές ιστορίες από το ραδιόφωνο.</td>
+<td width="50%" valign="top"><b>Τίτλος τραγουδιού</b><br>Βλέπεις τι παίζει, στην οθόνη «Παίζει τώρα» και σε πλήρη οθόνη. Αν θες, παίρνεις ειδοποίηση όταν αλλάζει.</td>
+<td width="50%" valign="top"><b>Ανακάλυψη</b><br>Κορυφαίες επιλογές, «Ανεβαίνουν τώρα», παρόμοιοι σταθμοί και «Τυχαία επιλογή».</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>Το μήνυμα της ημέρας</b><br>Ημερομηνία, καιρός, γιορτές και «Ήξερες ότι…» από την ιστορία του ραδιοφώνου.</td>
 <td width="50%" valign="top"><b>Όπως το θέλεις</b><br>Χρώματα, γραφικά, φωτεινό ή σκούρο και αρχική οθόνη στη σειρά που σου ταιριάζει.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>Ιστορικό και στατιστικά</b><br>Τι άκουσες και πόσο.</td>
+<td width="50%" valign="top"><b>Ιστορικό και στατιστικά</b><br>Τι άκουσες και πόσο, με αναζήτηση κάθε τραγουδιού στο Google ή στο YouTube.</td>
 <td width="50%" valign="top"><b>Στο Mac σου</b><br>AirPlay, άνοιγμα με την εκκίνηση, αντίγραφο των σταθμών και των ρυθμίσεων, ελληνικά και αγγλικά.</td>
 </tr>
 <tr>
@@ -64,6 +68,10 @@
 <tr>
 <td width="50%" valign="top"><b>Όταν ένας σταθμός δεν απαντά</b><br>Άκου παρόμοιο ή αγαπημένο, ή ψάξε αν άλλαξε διεύθυνση.</td>
 <td width="50%" valign="top"><b>Αυτόματη επανασύνδεση</b><br>Αν κοπεί το ίντερνετ ή κοιμηθεί το Mac, η μουσική συνεχίζει μόνη της.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>Ενημέρωση με ένα κλικ</b><br>Η νέα έκδοση ελέγχεται με ψηφιακή υπογραφή και εγκαθίσταται μόνη της.</td>
+<td width="50%" valign="top"><b>Η γνώμη σου</b><br>«Στείλε σχόλιο» από τις Ρυθμίσεις, κατευθείαν στη φόρμα επικοινωνίας.</td>
 </tr>
 </table>
 
@@ -80,19 +88,33 @@
 
 Το μήνυμα εμφανίζεται επειδή η εφαρμογή δεν έχει περάσει από τον έλεγχο της Apple. Άνοιξέ την μόνο αν την κατέβασες από αυτή τη σελίδα.
 
+### Αναγνώριση τραγουδιού
+
+Το κουμπί με τη νότα και το ερωτηματικό βρίσκεται στον κάτω player και στο «Παίζει τώρα» (ως «Αναγνώριση»). Όσο παίζει ο σταθμός, πάτα το και μια μικρή μπάρα θα σου πει αν βρέθηκε το τραγούδι.
+
+Την πρώτη φορά που θα το πατήσεις, το eFeM σου ζητά να προσθέσεις τη συντόμευση [eFeM Shazam](https://www.icloud.com/shortcuts/c70de00c3ab1439a82cb5720fdafcd05), χωρίς να αλλάξεις το όνομά της. Το Mac μπορεί να ζητήσει άδεια για το μικρόφωνο.
+
+Η αναγνώριση τραγουδιών γίνεται με το Shazam που είναι ενσωματωμένο στο Mac, μέσω της συντόμευσης. Το eFeM δεν ηχογραφεί. Λαμβάνει μόνο τον καλλιτέχνη, τον τίτλο και τον σύνδεσμο του τραγουδιού. Το Shazam είναι εμπορικό σήμα της Apple Inc. Το eFeM είναι ανεξάρτητη εφαρμογή και δεν συνδέεται με την Apple.
+
 ### Ενημερώσεις
 
-Το eFeM ελέγχει μία φορά τη μέρα αν βγήκε νέα έκδοση και σε ειδοποιεί (κλείνει από τις Ρυθμίσεις → Γενικά). Για να ενημερώσεις, κλείσε την εφαρμογή, κατέβασε το νέο zip και αντικατέστησε το παλιό eFeM στις Εφαρμογές. Οι σταθμοί και οι ρυθμίσεις σου μένουν. Ίσως χρειαστεί ξανά το «Άνοιγμα οπωσδήποτε».
+Το eFeM ελέγχει μία φορά τη μέρα αν βγήκε νέα έκδοση και σε ειδοποιεί (κλείνει από τις Ρυθμίσεις → Γενικά). Πατάς «Ενημέρωση τώρα»: κατεβαίνει, ελέγχεται η ψηφιακή υπογραφή της, αντικαθιστά την παλιά και το eFeM ανοίγει ξανά. Οι σταθμοί και οι ρυθμίσεις σου μένουν.
+
+**Έχεις την 2.2 ή παλαιότερη;** Αυτή τη μία φορά κάνε το με το χέρι: κλείσε την εφαρμογή, κατέβασε το νέο zip και αντικατέστησε το παλιό eFeM στις Εφαρμογές. Ίσως χρειαστεί ξανά το «Άνοιγμα οπωσδήποτε».
 
 ### Σταθμοί
 
-Το eFeM δεν έρχεται με σταθμούς. Τους διαλέγεις εσύ, από τον ανοιχτό κατάλογο [radio-browser.info](https://www.radio-browser.info) ή με δική σου διεύθυνση. Ο ήχος έρχεται απευθείας από κάθε σταθμό. Τα ονόματα και τα σήματα ανήκουν στους κατόχους τους.
+Το eFeM είναι μόνο ένα πρόγραμμα αναπαραγωγής. Δεν φιλοξενεί σταθμούς ή μουσική και δεν επιλέγει τι θα ακούσεις. Τους σταθμούς τους διαλέγεις εσύ, και ο ήχος έρχεται απευθείας από αυτούς. Δεν έρχεται με σταθμούς: τους βρίσκεις στον ανοιχτό κατάλογο [radio-browser.info](https://www.radio-browser.info) ή προσθέτεις δική σου διεύθυνση. Τα ονόματα και τα σήματα ανήκουν στους κατόχους τους.
 
-Αν εκπροσωπείς σταθμό ή έχεις δικαίωμα σε κάτι που εμφανίζεται, [επικοινώνησε μαζί μου](https://kotsakas.gr) και θα αφαιρεθεί ή θα διορθωθεί το συντομότερο.
+Σε κάθε περίπτωση, το eFeM δεν φιλοξενεί τους σταθμούς ούτε το περιεχόμενό τους. Αν εκπροσωπείς σταθμό ή έχεις δικαίωμα σε κάτι που εμφανίζεται στην εφαρμογή, επικοινώνησε μαζί μου από τη φόρμα στο [kotsakas.gr](https://kotsakas.gr).
 
 ### Απόρρητο
 
-Δεν υπάρχει λογαριασμός ούτε παρακολούθηση. Οι σταθμοί, οι ρυθμίσεις και το ιστορικό μένουν στο Mac σου. Ό,τι ψάχνεις στο «Βρες σταθμό» στέλνεται στο radio-browser. Το ίδιο και η διεύθυνση ή το όνομα ενός σταθμού, όταν τον προσθέτεις με σύνδεσμο ή ψάχνεις τη νέα του διεύθυνση. Η εφαρμογή συνδέεται επίσης με τους σταθμούς, τη Wikipedia, το Open-Meteo, το cdnjs και το GitHub, που βλέπουν τη διεύθυνση IP σου.
+Δεν υπάρχει λογαριασμός ούτε παρακολούθηση. Οι σταθμοί, οι ρυθμίσεις και το ιστορικό μένουν στο Mac σου. Στο radio-browser στέλνονται όσα ψάχνεις στο «Βρες σταθμό», και η διεύθυνση ή το όνομα ενός σταθμού όταν τον προσθέτεις με σύνδεσμο, όταν ψάχνεις νέα διεύθυνση ή όταν συμπληρώνονται τα στοιχεία του. Η εφαρμογή συνδέεται επίσης με τους σταθμούς, τη Wikipedia, το Open-Meteo, το cdnjs και το GitHub, που βλέπουν τη διεύθυνση IP σου. Η αναγνώριση τραγουδιού γίνεται από την υπηρεσία της Apple, μόνο όταν πατάς «Αναγνώριση». Οι σύνδεσμοι Google, YouTube, Shazam και iCloud ανοίγουν στον browser σου.
+
+### Σχόλια και προβλήματα
+
+Γράψε μου από τη φόρμα επικοινωνίας στο [kotsakas.gr](https://kotsakas.gr) (ή από τις Ρυθμίσεις → «Στείλε σχόλιο»).
 
 ---
 
@@ -104,19 +126,23 @@ Find the stations you like and make eFeM your own.
 
 <table>
 <tr>
-<td width="50%" valign="top"><b>Your stations</b><br>Find them in an open worldwide directory or add your own address.</td>
-<td width="50%" valign="top"><b>Favourites and pins</b><br>As many favourites as you like, sorted and by genre, and nine pins one click away.</td>
+<td width="50%" valign="top"><b>Your stations</b><br>Find them in an open directory, by language and country, or add your own address.</td>
+<td width="50%" valign="top"><b>Favourites and pins</b><br>As many favourites as you like, sorted and by genre, and nine pins one click away. A filled heart and pin mark them everywhere.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>Song titles</b><br>See what is playing, even in full screen, and get a notification when it changes if you wish.</td>
-<td width="50%" valign="top"><b>Discovery</b><br>Top picks, similar stations and “Surprise me”.</td>
+<td width="50%" valign="top"><b>Song recognition</b><br>The station does not say what is playing? Press the note with the question mark: the Shazam built into your Mac finds the song and keeps it in History, with a link.</td>
+<td width="50%" valign="top"><b>Station details</b><br>Genre, language, country, quality and website, where available.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>Message of the day</b><br>Date, weather, holidays and little stories from radio history.</td>
+<td width="50%" valign="top"><b>Song titles</b><br>See what is playing on the “Now playing” screen, also in full screen, and get a notification when it changes if you wish.</td>
+<td width="50%" valign="top"><b>Discovery</b><br>Top picks, “Trending now”, similar stations and “Surprise me”.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>Message of the day</b><br>Date, weather, holidays and “Did you know…” facts from radio history.</td>
 <td width="50%" valign="top"><b>Make it yours</b><br>Colours, patterns, light or dark, and a home screen in the order you like.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>History and stats</b><br>What you listened to and how much.</td>
+<td width="50%" valign="top"><b>History and stats</b><br>What you listened to and how much, with a Google or YouTube search for every song.</td>
 <td width="50%" valign="top"><b>At home on your Mac</b><br>AirPlay, open at login, backup of your stations and settings, Greek and English.</td>
 </tr>
 <tr>
@@ -126,6 +152,10 @@ Find the stations you like and make eFeM your own.
 <tr>
 <td width="50%" valign="top"><b>When a station is not responding</b><br>Play something similar or a favourite, or check for a new address.</td>
 <td width="50%" valign="top"><b>Automatic reconnection</b><br>After an internet drop or when your Mac wakes, the music picks up again.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>One-click updates</b><br>A new version is checked against its digital signature and installs itself.</td>
+<td width="50%" valign="top"><b>Your feedback</b><br>“Send feedback” in Settings takes you to the contact form.</td>
 </tr>
 </table>
 
@@ -142,19 +172,33 @@ Find the stations you like and make eFeM your own.
 
 The message appears because the app has not been checked (notarized) by Apple. Only open it if you downloaded it from this page.
 
+### Song recognition
+
+The button with the note and question mark sits in the bottom player and in “Now playing” (as “Identify”). While a station is playing, press it and a small bar tells you whether the song was found.
+
+The first time you press it, eFeM asks you to add the [eFeM Shazam](https://www.icloud.com/shortcuts/c70de00c3ab1439a82cb5720fdafcd05) shortcut, keeping its name. Your Mac may ask for permission to use the microphone.
+
+Song recognition uses the Shazam feature built into your Mac, through the shortcut. eFeM does not record audio; it only receives the artist, title and song link. Recognition is performed by Apple’s service. Shazam is a trademark of Apple Inc. eFeM is an independent app and is not affiliated with Apple.
+
 ### Updates
 
-eFeM checks once a day for a new version and lets you know (you can turn this off in Settings → General). To update, quit the app, download the new zip and replace the old eFeM in Applications. Your stations and settings stay. You may need “Open Anyway” again.
+eFeM checks once a day for a new version and lets you know (you can turn this off in Settings → General). Press “Update now”: it downloads, checks the digital signature, replaces the old app and reopens. Your stations and settings stay.
+
+**On 2.2 or older?** Update by hand this one time: quit the app, download the new zip and replace the old eFeM in Applications. You may need “Open Anyway” again.
 
 ### Stations
 
-eFeM ships with no stations. You choose them, from the open directory [radio-browser.info](https://www.radio-browser.info) or by adding your own address. Audio comes straight from each station. Names and marks belong to their owners.
+eFeM is just a player. It does not host stations or music, and it does not choose what you hear. You pick the stations, and the audio comes straight from them. It ships with none: find them in the open directory [radio-browser.info](https://www.radio-browser.info) or add your own address. Names and marks belong to their owners.
 
-If you represent a station, or hold rights to something that appears in the app, [contact me](https://kotsakas.gr) and it will be removed or corrected as soon as possible.
+In any case, eFeM does not host the stations or their content. If you represent a station, or hold rights to something that appears in the app, contact me through the form at [kotsakas.gr](https://kotsakas.gr).
 
 ### Privacy
 
-There is no account and no tracking. Your stations, settings and history stay on your Mac. What you type in “Find station” is sent to radio-browser. So is a station’s address or name when you add it with a link or check for its new address. The app also connects to the stations, Wikipedia, Open-Meteo, cdnjs and GitHub, which can see your IP address.
+There is no account and no tracking. Your stations, settings and history stay on your Mac. Radio-browser receives what you type in “Find station”, and a station’s address or name when you add it with a link, check for a new address or have its details filled in. The app also connects to the stations, Wikipedia, Open-Meteo, cdnjs and GitHub, which can see your IP address. Song recognition is done by Apple’s service, only when you press “Identify”. Google, YouTube, Shazam and iCloud links open in your browser.
+
+### Feedback and problems
+
+Write to me through the contact form at [kotsakas.gr](https://kotsakas.gr) (or Settings → “Send feedback”).
 
 ---
 
