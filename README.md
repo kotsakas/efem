@@ -54,8 +54,8 @@
 <td width="50%" valign="top"><img src="icons/info.svg" width="20" height="20" align="absmiddle" alt="">&nbsp; <b>Στοιχεία σταθμού</b><br>Είδος, γλώσσα, χώρα, ποιότητα και ιστοσελίδα, όπου υπάρχουν.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="icons/song.svg" width="20" height="20" align="absmiddle" alt="">&nbsp; <b>Τίτλος τραγουδιού</b><br>Βλέπεις τι παίζει, στην οθόνη «Παίζει τώρα» και σε πλήρη οθόνη. Αν θες, παίρνεις ειδοποίηση όταν αλλάζει.</td>
-<td width="50%" valign="top"><img src="icons/discover.svg" width="20" height="20" align="absmiddle" alt="">&nbsp; <b>Ανακάλυψη</b><br>Κορυφαίες επιλογές, «Ανεβαίνουν τώρα», παρόμοιοι σταθμοί και «Τυχαία επιλογή».</td>
+<td width="50%" valign="top"><img src="icons/song.svg" width="20" height="20" align="absmiddle" alt="">&nbsp; <b>Τίτλος τραγουδιού</b><br>Βλέπεις τι παίζει, στην οθόνη «Παίζει τώρα» και σε πλήρη οθόνη. Ένας χάρτης στο φόντο δείχνει από πού εκπέμπει ο σταθμός. Αν θες, παίρνεις ειδοποίηση όταν αλλάζει.</td>
+<td width="50%" valign="top"><img src="icons/discover.svg" width="20" height="20" align="absmiddle" alt="">&nbsp; <b>Ανακάλυψη</b><br>Κορυφαίες επιλογές, «Ανεβαίνουν τώρα», «Νέοι για σένα» με βάση όσα ακούς και «Τυχαία επιλογή».</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><img src="icons/day.svg" width="20" height="20" align="absmiddle" alt="">&nbsp; <b>Το μήνυμα της ημέρας</b><br>Ημερομηνία, καιρός, γιορτές και «Ήξερες ότι…» από την ιστορία του ραδιοφώνου.</td>
@@ -114,7 +114,7 @@
 
 ### <img src="icons/privacy.svg" width="22" height="22" align="absmiddle" alt="">&nbsp; Απόρρητο
 
-Δεν υπάρχει λογαριασμός ούτε παρακολούθηση. Οι σταθμοί, οι ρυθμίσεις και το ιστορικό μένουν στο Mac σου. Στο radio-browser στέλνονται όσα ψάχνεις στο «Βρες σταθμό», και η διεύθυνση ή το όνομα ενός σταθμού όταν τον προσθέτεις με σύνδεσμο, όταν ψάχνεις νέα διεύθυνση ή όταν συμπληρώνονται τα στοιχεία του. Η εφαρμογή συνδέεται επίσης με τους σταθμούς, τη Wikipedia, το Open-Meteo, το cdnjs και το GitHub, που βλέπουν τη διεύθυνση IP σου. Η αναγνώριση τραγουδιού γίνεται από την υπηρεσία της Apple, μόνο όταν πατάς «Αναγνώριση». Οι σύνδεσμοι Google, YouTube, Shazam και iCloud ανοίγουν στον browser σου.
+Δεν υπάρχει λογαριασμός ούτε παρακολούθηση. Οι σταθμοί, οι ρυθμίσεις και το ιστορικό μένουν στο Mac σου. Στο radio-browser στέλνονται όσα ψάχνεις στο «Βρες σταθμό», και η διεύθυνση ή το όνομα ενός σταθμού όταν τον προσθέτεις με σύνδεσμο, όταν ψάχνεις νέα διεύθυνση ή όταν συμπληρώνονται τα στοιχεία του. Για τους «Νέους για σένα» στέλνονται επίσης, μία φορά τη μέρα, τα είδη και η γλώσσα που ακούς πιο πολύ (κλείνει από τις Ρυθμίσεις). Για τον χάρτη, η περιοχή ή η χώρα του σταθμού, ή η πόλη που γράφεις, στέλνεται στο Open-Meteo (κλείνει από τις Ρυθμίσεις). Η εφαρμογή συνδέεται επίσης με τους σταθμούς, τη Wikipedia, το Open-Meteo, το cdnjs και το GitHub, που βλέπουν τη διεύθυνση IP σου. Η αναγνώριση τραγουδιού γίνεται από την υπηρεσία της Apple, μόνο όταν πατάς «Αναγνώριση». Οι σύνδεσμοι Google, YouTube, Shazam και iCloud ανοίγουν στον browser σου.
 
 ### <img src="icons/feedback.svg" width="22" height="22" align="absmiddle" alt="">&nbsp; Σχόλια και προβλήματα
 
@@ -140,8 +140,8 @@ Find the stations you like and make eFeM your own.
 <td width="50%" valign="top"><img src="icons/info.svg" width="20" height="20" align="absmiddle" alt="">&nbsp; <b>Station details</b><br>Genre, language, country, quality and website, where available.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="icons/song.svg" width="20" height="20" align="absmiddle" alt="">&nbsp; <b>Song titles</b><br>See what is playing on the “Now playing” screen, also in full screen, and get a notification when it changes if you wish.</td>
-<td width="50%" valign="top"><img src="icons/discover.svg" width="20" height="20" align="absmiddle" alt="">&nbsp; <b>Discovery</b><br>Top picks, “Trending now”, similar stations and “Surprise me”.</td>
+<td width="50%" valign="top"><img src="icons/song.svg" width="20" height="20" align="absmiddle" alt="">&nbsp; <b>Song titles</b><br>See what is playing on the “Now playing” screen, with a map showing where the station broadcasts from, also in full screen, and get a notification when it changes if you wish.</td>
+<td width="50%" valign="top"><img src="icons/discover.svg" width="20" height="20" align="absmiddle" alt="">&nbsp; <b>Discovery</b><br>Top picks, “Trending now”, “New for you” based on what you listen to and “Surprise me”.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><img src="icons/day.svg" width="20" height="20" align="absmiddle" alt="">&nbsp; <b>Message of the day</b><br>Date, weather, holidays and “Did you know…” facts from radio history.</td>
@@ -200,7 +200,7 @@ In any case, eFeM does not host the stations or their content. If you represent 
 
 ### <img src="icons/privacy.svg" width="22" height="22" align="absmiddle" alt="">&nbsp; Privacy
 
-There is no account and no tracking. Your stations, settings and history stay on your Mac. Radio-browser receives what you type in “Find station”, and a station’s address or name when you add it with a link, check for a new address or have its details filled in. The app also connects to the stations, Wikipedia, Open-Meteo, cdnjs and GitHub, which can see your IP address. Song recognition is done by Apple’s service, only when you press “Identify”. Google, YouTube, Shazam and iCloud links open in your browser.
+There is no account and no tracking. Your stations, settings and history stay on your Mac. Radio-browser receives what you type in “Find station”, and a station’s address or name when you add it with a link, check for a new address or have its details filled in. For “New for you”, the genres and language you listen to most are also sent, once a day (you can turn this off in Settings). For the map, the station’s region or country, or the city you type, is sent to Open-Meteo (you can turn this off in Settings). The app also connects to the stations, Wikipedia, Open-Meteo, cdnjs and GitHub, which can see your IP address. Song recognition is done by Apple’s service, only when you press “Identify”. Google, YouTube, Shazam and iCloud links open in your browser.
 
 ### <img src="icons/feedback.svg" width="22" height="22" align="absmiddle" alt="">&nbsp; Feedback and problems
 
