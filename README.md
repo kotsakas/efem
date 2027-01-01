@@ -15,7 +15,7 @@
   <img src="https://img.shields.io/badge/Apple%20Silicon%20%7C%20Intel-universal-e0765a" alt="Apple Silicon και Intel">
 </p>
 
-<a href="https://github.com/kotsakas/efem/releases/latest"><img src="https://img.shields.io/badge/%E2%AC%87%20%20%CE%9A%CE%B1%CF%84%CE%AD%CE%B2%CE%B1%CF%83%CE%BC%CE%B1%20%C2%B7%20Download-e0765a?style=for-the-badge" height="44" alt="ΚΑΤΕΒΑΣΜΑ · DOWNLOAD"></a>
+<a href="https://github.com/kotsakas/efem/releases/latest"><img src="https://img.shields.io/badge/%E2%AC%87%20%20%CE%9A%CE%91%CE%A4%CE%95%CE%92%CE%91%CE%A3%CE%9C%CE%91%20%C2%B7%20DOWNLOAD-e0765a?style=for-the-badge" height="44" alt="Κατέβασμα · Download"></a>
 
 <p><a href="#ελληνικά"><b>Ελληνικά</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="#english"><b>English</b></a></p>
 
