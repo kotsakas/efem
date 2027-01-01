@@ -23,12 +23,16 @@
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/user-attachments/assets/0d36164b-5c72-4035-9e1d-aff855d3d381"><img src="https://github.com/user-attachments/assets/0d36164b-5c72-4035-9e1d-aff855d3d381" alt="eFeM, εικόνα 1 · screenshot 1"></a></td>
-<td width="50%"><a href="https://github.com/user-attachments/assets/b688dfdb-2a71-4d15-99c4-b645f8129ec8"><img src="https://github.com/user-attachments/assets/b688dfdb-2a71-4d15-99c4-b645f8129ec8" alt="eFeM, εικόνα 2 · screenshot 2"></a></td>
+<td width="50%"><a href="screenshots/1-home.png"><img src="screenshots/1-home.png" alt="Αρχική · Home"></a></td>
+<td width="50%"><a href="screenshots/2-now-playing.png"><img src="screenshots/2-now-playing.png" alt="Παίζει τώρα · Now playing"></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/user-attachments/assets/a51432a1-4dd9-4c35-9199-c35e5c0ce462"><img src="https://github.com/user-attachments/assets/a51432a1-4dd9-4c35-9199-c35e5c0ce462" alt="eFeM, εικόνα 3 · screenshot 3"></a></td>
-<td width="50%"><a href="https://github.com/user-attachments/assets/fd3fa3d3-71e1-4f50-b5f2-3ae790e462c0"><img src="https://github.com/user-attachments/assets/fd3fa3d3-71e1-4f50-b5f2-3ae790e462c0" alt="eFeM, εικόνα 4 · screenshot 4"></a></td>
+<td width="50%"><a href="screenshots/3-find-station.png"><img src="screenshots/3-find-station.png" alt="Βρες σταθμό · Find station"></a></td>
+<td width="50%"><a href="screenshots/4-favourites.png"><img src="screenshots/4-favourites.png" alt="Αγαπημένα · Favourites"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="screenshots/5-statistics.png"><img src="screenshots/5-statistics.png" alt="Στατιστικά · Statistics"></a></td>
+<td width="50%"><a href="screenshots/6-history.png"><img src="screenshots/6-history.png" alt="Ιστορικό · History"></a></td>
 </tr>
 </table>
 
