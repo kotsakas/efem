@@ -59,7 +59,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><img src="icons/day.svg" width="20" height="20" align="absmiddle" alt="">&nbsp; <b>Το μήνυμα της ημέρας</b><br>Ημερομηνία, καιρός, γιορτές και «Ήξερες ότι…» από την ιστορία του ραδιοφώνου.</td>
-<td width="50%" valign="top"><img src="icons/colour.svg" width="20" height="20" align="absmiddle" alt="">&nbsp; <b>Όπως το θέλεις</b><br>Χρώματα, γραφικά, φωτεινό ή σκούρο και αρχική οθόνη στη σειρά που σου ταιριάζει.</td>
+<td width="50%" valign="top"><img src="icons/colour.svg" width="20" height="20" align="absmiddle" alt="">&nbsp; <b>Όπως το θέλεις</b><br>Χρώματα, γραφικά που μπορούν να κινούνται με τη μουσική (πειραματικό, macOS 14.4+), φωτεινό ή σκούρο και αρχική οθόνη στη σειρά που σου ταιριάζει.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><img src="icons/stats.svg" width="20" height="20" align="absmiddle" alt="">&nbsp; <b>Ιστορικό και στατιστικά</b><br>Τι άκουσες και πόσο, με αναζήτηση κάθε τραγουδιού στο Google ή στο YouTube.</td>
@@ -114,7 +114,7 @@
 
 ### <img src="icons/privacy.svg" width="22" height="22" align="absmiddle" alt="">&nbsp; Απόρρητο
 
-Δεν υπάρχει λογαριασμός ούτε παρακολούθηση. Οι σταθμοί, οι ρυθμίσεις και το ιστορικό μένουν στο Mac σου. Στο radio-browser στέλνονται όσα ψάχνεις στο «Βρες σταθμό», και η διεύθυνση ή το όνομα ενός σταθμού όταν τον προσθέτεις με σύνδεσμο, όταν ψάχνεις νέα διεύθυνση ή όταν συμπληρώνονται τα στοιχεία του. Για τους «Νέους για σένα» στέλνονται επίσης, μία φορά τη μέρα, τα είδη και η γλώσσα που ακούς πιο πολύ (κλείνει από τις Ρυθμίσεις). Για τον χάρτη, η περιοχή ή η χώρα του σταθμού, ή η πόλη που γράφεις, στέλνεται στο Open-Meteo (κλείνει από τις Ρυθμίσεις). Η εφαρμογή συνδέεται επίσης με τους σταθμούς, τη Wikipedia, το Open-Meteo, το cdnjs και το GitHub, που βλέπουν τη διεύθυνση IP σου. Η αναγνώριση τραγουδιού γίνεται από την υπηρεσία της Apple, μόνο όταν πατάς «Αναγνώριση». Οι σύνδεσμοι Google, YouTube, Shazam και iCloud ανοίγουν στον browser σου.
+Δεν υπάρχει λογαριασμός ούτε παρακολούθηση. Οι σταθμοί, οι ρυθμίσεις και το ιστορικό μένουν στο Mac σου. Στο radio-browser στέλνονται όσα ψάχνεις στο «Βρες σταθμό», και η διεύθυνση ή το όνομα ενός σταθμού όταν τον προσθέτεις με σύνδεσμο, όταν ψάχνεις νέα διεύθυνση ή όταν συμπληρώνονται τα στοιχεία του. Για τους «Νέους για σένα» στέλνονται επίσης, μία φορά τη μέρα, τα είδη και η γλώσσα που ακούς πιο πολύ (κλείνει από τις Ρυθμίσεις). Για τον χάρτη, η περιοχή ή η χώρα του σταθμού, ή η πόλη που γράφεις, στέλνεται στο Open-Meteo (κλείνει από τις Ρυθμίσεις). Αν ανοίξεις την «Κίνηση με τη μουσική», το eFeM ακούει μόνο τον δικό του ήχο, χωρίς να τον αποθηκεύει ή να τον στέλνει. Η εφαρμογή συνδέεται επίσης με τους σταθμούς, τη Wikipedia, το Open-Meteo, το cdnjs και το GitHub, που βλέπουν τη διεύθυνση IP σου. Η αναγνώριση τραγουδιού γίνεται από την υπηρεσία της Apple, μόνο όταν πατάς «Αναγνώριση». Οι σύνδεσμοι Google, YouTube, Shazam και iCloud ανοίγουν στον browser σου.
 
 ### <img src="icons/feedback.svg" width="22" height="22" align="absmiddle" alt="">&nbsp; Σχόλια και προβλήματα
 
@@ -145,7 +145,7 @@ Find the stations you like and make eFeM your own.
 </tr>
 <tr>
 <td width="50%" valign="top"><img src="icons/day.svg" width="20" height="20" align="absmiddle" alt="">&nbsp; <b>Message of the day</b><br>Date, weather, holidays and “Did you know…” facts from radio history.</td>
-<td width="50%" valign="top"><img src="icons/colour.svg" width="20" height="20" align="absmiddle" alt="">&nbsp; <b>Make it yours</b><br>Colours, patterns, light or dark, and a home screen in the order you like.</td>
+<td width="50%" valign="top"><img src="icons/colour.svg" width="20" height="20" align="absmiddle" alt="">&nbsp; <b>Make it yours</b><br>Colours, patterns, graphics that can move with the music (experimental, macOS 14.4+), light or dark, and a home screen in the order you like.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><img src="icons/stats.svg" width="20" height="20" align="absmiddle" alt="">&nbsp; <b>History and stats</b><br>What you listened to and how much, with a Google or YouTube search for every song.</td>
@@ -200,7 +200,7 @@ In any case, eFeM does not host the stations or their content. If you represent 
 
 ### <img src="icons/privacy.svg" width="22" height="22" align="absmiddle" alt="">&nbsp; Privacy
 
-There is no account and no tracking. Your stations, settings and history stay on your Mac. Radio-browser receives what you type in “Find station”, and a station’s address or name when you add it with a link, check for a new address or have its details filled in. For “New for you”, the genres and language you listen to most are also sent, once a day (you can turn this off in Settings). For the map, the station’s region or country, or the city you type, is sent to Open-Meteo (you can turn this off in Settings). The app also connects to the stations, Wikipedia, Open-Meteo, cdnjs and GitHub, which can see your IP address. Song recognition is done by Apple’s service, only when you press “Identify”. Google, YouTube, Shazam and iCloud links open in your browser.
+There is no account and no tracking. Your stations, settings and history stay on your Mac. Radio-browser receives what you type in “Find station”, and a station’s address or name when you add it with a link, check for a new address or have its details filled in. For “New for you”, the genres and language you listen to most are also sent, once a day (you can turn this off in Settings). For the map, the station’s region or country, or the city you type, is sent to Open-Meteo (you can turn this off in Settings). If you turn on “Move with the music”, eFeM listens only to its own sound, and neither stores nor sends it. The app also connects to the stations, Wikipedia, Open-Meteo, cdnjs and GitHub, which can see your IP address. Song recognition is done by Apple’s service, only when you press “Identify”. Google, YouTube, Shazam and iCloud links open in your browser.
 
 ### <img src="icons/feedback.svg" width="22" height="22" align="absmiddle" alt="">&nbsp; Feedback and problems
 
